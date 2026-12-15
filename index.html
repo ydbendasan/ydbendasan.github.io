@@ -1446,7 +1446,8 @@ const seasons = {
            5, 9, null, 12, 17, 16, 12, null, 14, null, 11, 7, 9, null, 2, null],
   },
 };
-const THEMES = ['neon', 'rhythm', 'dream', ...Object.keys(seasons)];
+// Keep off-season artwork and music dormant until their next release.
+const THEMES = ['neon', 'rhythm', 'dream', 'christmas'];
 
 function activeTheme() {
   return started ? swing.theme : store.data.settings.theme;
